@@ -3,6 +3,13 @@
 Living backlog. Check items off (or move to MEMORY.md as a dated entry) as they're
 done — don't just accumulate; keep this reflecting real, current state.
 
+## 🟢 2026-12-13 — Website wording aligned with LRX One Hive
+- [x] Removed the EU hosting claim and the PayFast EFT billing claim for Hive
+      (see MEMORY.md 2026-12-13).
+- [ ] Decide whether billing.html / index.html LRX One Billing copy (EU hosting,
+      PayFast EFT) should change once that product is scoped.
+
+
 ## Fixed 2026-08-25 (favicons and apple-touch-icon regenerated from vector)
 
 - [x] `favicon.ico`, `favicon-16/32/192/512.png`, and
