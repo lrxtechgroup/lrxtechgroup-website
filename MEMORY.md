@@ -6,6 +6,20 @@ time you finish a unit of work here.
 
 ---
 
+## 2026-12-15 — Privacy policy names Ireland for AI document indexing
+
+AWS doesn't offer LRX One Hive's embedding model (Titan Text Embeddings V2)
+in Cape Town, so Brandon chose (2026-12-15) to keep everything in af-south-1
+except AI document indexing, which runs in AWS eu-west-1 (Ireland). He asked
+for the policy to say so. privacy.html: new processor row "Amazon Web
+Services (AWS Ireland)" for AI document search, and the hosting paragraph
+names that one exception (document text and search questions are sent to
+Ireland to be indexed; the index is stored in Cape Town). Last updated date
+moved to 15 December 2026. faq.html's hosting answer already covers
+processors outside the region, so it's unchanged.
+
+---
+
 ## 2026-12-13 — Hosting and payment wording now matches LRX One Hive as built
 
 Brandon chose to change the website rather than build EU hosting and PayFast EFT
