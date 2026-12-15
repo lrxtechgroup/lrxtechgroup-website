@@ -3,6 +3,11 @@
 Living backlog. Check items off (or move to MEMORY.md as a dated entry) as they're
 done — don't just accumulate; keep this reflecting real, current state.
 
+## 🟢 2026-12-15 — Privacy policy: Ireland for AI document indexing
+- [x] privacy.html names AWS Ireland for AI document search (see MEMORY.md).
+- [ ] If Hive's AI indexing region changes again (e.g. AWS adds the model in
+      Cape Town), update privacy.html's processor table and hosting paragraph.
+
 ## 🟢 2026-12-13 — Website wording aligned with LRX One Hive
 - [x] Removed the EU hosting claim and the PayFast EFT billing claim for Hive
       (see MEMORY.md 2026-12-13).
